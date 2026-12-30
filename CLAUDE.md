@@ -114,7 +114,7 @@ Quando ti incollo il testo della pagina "All Signs (printer-friendly)" in ingles
 2. Traducili in italiano naturale e scorrevole, fedele al tono ironico e affettuoso dell'originale. Non riassumere e non aggiungere nulla. Togli la stranezza involontaria dei calchi dall'inglese, ma conserva quella voluta, che è la voce di Brezsny (immagini surreali, esagerazioni, giochi di parole come «wayyyy» → «mooolto»): rendere il testo più italiano non vuol dire normalizzarlo. Dove si può, usa formulazioni che valgano per chiunque, senza dare un genere al lettore. Se l'originale contiene pubblicità (audio-oroscopi, abbonamenti, donazioni), toglila.
 3. Dividi ogni testo in 2–3 paragrafi dove il senso lo suggerisce.
 4. Riscrivi `data/settimana.json`, salvando anche l'originale inglese diviso negli stessi paragrafi.
-5. Misura la lunghezza di ogni scontrino e segnalami quelli oltre i 13 cm circa.
+5. Misura la lunghezza di ogni scontrino e segnalami quelli oltre i 13 cm circa, solo come informazione: da dicembre 2026 leggo soprattutto dal telefono e stampo di rado, quindi uno scontrino lungo non è un problema e non va accorciato.
 6. Fammi vedere un'anteprima, poi, solo con il mio ok, fai commit con messaggio `Settimana del <data>` e push su `main`. Vercel pubblica da solo in un paio di minuti.
 
 ### A richiesta
